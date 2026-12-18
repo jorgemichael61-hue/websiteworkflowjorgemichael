@@ -34,6 +34,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .ct-reels{max-width:900px}
 @media (max-width:700px){.ct-grid{grid-template-columns:repeat(2,1fr)}.ct-reels{grid-template-columns:1fr 1fr}}
+.ar-card{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#0E0E0E;color:#FFFFFF;border-top:6px solid #B3121D;overflow:hidden}
+@media (max-width:760px){.ar-card{grid-template-columns:1fr}.ar-card img{max-height:420px}}
+.ar-player{display:flex;align-items:center;gap:18px;background:#1A1A1A;padding:16px 20px;border-radius:999px}
+.ar-btn{flex:0 0 auto;width:60px;height:60px;border-radius:50%;border:0;background:#B3121D;color:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s ease}
+.ar-btn:hover{transform:scale(1.08)}
+.ar-wave{display:flex;align-items:center;gap:3px;height:40px;cursor:pointer}
+.ar-wave i{flex:1;background:#555555;border-radius:2px;transition:background .2s}
+.ar-wave i.on{background:#FF5A5F}
+.ar-card.playing .ar-wave i{animation:arp 1s ease-in-out infinite alternate}
+.ar-card.playing .ar-wave i:nth-child(3n){animation-delay:.2s}.ar-card.playing .ar-wave i:nth-child(3n+1){animation-delay:.45s}
+@keyframes arp{from{transform:scaleY(.6)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion: reduce){.ar-card.playing .ar-wave i{animation:none}}
 </style>
 </head>
 <body>
@@ -250,6 +262,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 3px; color: #B3121D">KIND WORDS</p>
 <h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(40px, 5vw, 72px); line-height: 1">REVIEWS</h2>
 </div>
+<div class="ar-card">
+<img src="images/review-hayley.jpg" alt="Hayley Casey" loading="lazy" style="display: block; width: 100%; height: 100%; min-height: 320px; object-fit: cover; object-position: 50% 15%">
+<div style="padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: center; gap: 22px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 3px; color: #FF5A5F">VOICE NOTE REVIEW 🎧</p>
+<p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(32px, 4vw, 52px); line-height: 1">HEAR IT FROM HAYLEY</p>
+<div class="ar-player">
+<button type="button" class="ar-btn" aria-label="Play Hayley's voice note"><svg class="ar-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="ar-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div class="ar-wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:25%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:75%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:60%"></i><i style="height:95%"></i><i style="height:45%"></i><i style="height:70%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:50%"></i><i style="height:60%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:30%"></i></div>
+<div style="display: flex; justify-content: space-between; font-size: 13px; color: #BDBDBD"><span class="ar-cur">0:00</span><span>1:20</span></div>
+</div>
+</div>
+<audio class="ar-audio" src="audio/review-hayley.m4a" preload="none"></audio>
+<p style="margin: 0; font-weight: 700; font-size: 16px">Hayley Casey · <a href="https://www.instagram.com/hayleycaseypmu" style="font-weight: 500; color: #FF5A5F">@hayleycaseypmu</a></p>
+</div>
+</div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 <figure style="flex: 1 1 340px; min-width: 0; margin: 0; background: #FFFFFF; border-top: 6px solid #B3121D; padding: 40px; display: flex; flex-direction: column; gap: 24px">
 <p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: 72px; line-height: 0.6; color: #B3121D" aria-hidden="true">“</p>
@@ -337,6 +365,17 @@ els.forEach(function(e){io.observe(e)});})();
 (function(){var v=document.querySelectorAll('video.reel');if(!('IntersectionObserver' in window))return;
 var io=new IntersectionObserver(function(en){en.forEach(function(x){var el=x.target;if(x.isIntersecting){if(el.preload==='none')el.preload='auto';var p=el.play();if(p&&p.catch)p.catch(function(){})}else{el.pause()}})},{threshold:.5});
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)v.forEach(function(e){io.observe(e)});})();
+</script>
+<script>
+(function(){document.querySelectorAll('.ar-card').forEach(function(c){
+var a=c.querySelector('.ar-audio'),b=c.querySelector('.ar-btn'),bars=c.querySelectorAll('.ar-wave i'),cur=c.querySelector('.ar-cur'),w=c.querySelector('.ar-wave');
+function fmt(t){t=Math.floor(t||0);return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
+function ui(p){c.classList.toggle('playing',p);c.querySelector('.ar-play').style.display=p?'none':'';c.querySelector('.ar-pause').style.display=p?'':'none';b.setAttribute('aria-label',p?'Pause voice note':'Play voice note')}
+b.addEventListener('click',function(){if(a.paused){a.play()}else{a.pause()}});
+a.addEventListener('play',function(){ui(true)});a.addEventListener('pause',function(){ui(false)});a.addEventListener('ended',function(){ui(false)});
+a.addEventListener('timeupdate',function(){cur.textContent=fmt(a.currentTime);var f=a.duration?a.currentTime/a.duration:0;bars.forEach(function(x,i){x.classList.toggle('on',i/bars.length<f)})});
+w.addEventListener('click',function(e){var r=w.getBoundingClientRect();var go=function(){a.currentTime=(e.clientX-r.left)/r.width*a.duration;a.play()};if(a.duration){go()}else{a.addEventListener('loadedmetadata',go,{once:true});a.load()}});
+});})();
 </script>
 </body>
 </html>
