@@ -25,6 +25,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .wa-float{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#0E0E0E;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:16px;padding:14px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .wa-float:hover{color:#0E0E0E;filter:brightness(1.05)}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.ph-item{overflow:hidden;opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.ph-item.in{opacity:1;transform:none}
+.ph-item img{transition:transform .7s ease}
+.ph-item:hover img{transform:scale(1.06)}
+@media (prefers-reduced-motion: reduce){.ph-item{opacity:1;transform:none;transition:none}.ph-item img{transition:none}}
 </style>
 </head>
 <body>
@@ -38,6 +44,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; font-size: 15px; font-weight: 500">
 <a href="#about" style="color: #FFFFFF; text-decoration: none">About</a>
 <a href="#services" style="color: #FFFFFF; text-decoration: none">Services</a>
+<a href="#photography" style="color: #FFFFFF; text-decoration: none">Photography</a>
 <a href="#websites" style="color: #FFFFFF; text-decoration: none">Websites</a>
 <a href="#reviews" style="color: #FFFFFF; text-decoration: none">Reviews</a>
 <a href="#contact" style="color: #FFFFFF; text-decoration: none">Contact</a>
@@ -103,6 +110,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D6D6D6">Monthly content made for your business. Choose 12, 16 or 20 posts a month.</p>
 <ul style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.9; color: #D6D6D6">
 <li>12, 16 or 20 posts per month</li>
+<li>Product photography (<a href="#photography" style="color: #FF5A5F">see examples</a>)</li>
 </ul>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: #FFFFFF">OPTIONAL ADD-ONS</p>
@@ -140,6 +148,26 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 1px; color: #FFFFFF">CALL LENGTH: APPROX. 60 TO 90 MINS</p>
 <p style="margin: auto 0 0 0; font-size: 15px; color: #BDBDBD">Fixed price <span style="font-family: Anton, Impact, sans-serif; font-size: 44px; color: #FFFFFF">£75</span></p>
 </article>
+</div>
+</div>
+</section>
+
+<section id="photography" style="background: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 3px; color: #B3121D">OUR WORK</p>
+<h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(40px, 5vw, 72px); line-height: 1">PRODUCT PHOTOGRAPHY</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #444444">Styled photos that make your products stand out, from cosy Christmas shoots to sunny summer flat lays. Shot for FLO Skincare.</p>
+</div>
+<a href="https://wa.me/447706666308?text=Hi%20Natasha!%20I%27d%20love%20to%20know%20more%20about%20product%20photography." style="background: #B3121D; color: #FFFFFF; text-decoration: none; padding: 16px 26px; font-weight: 700; display: inline-block">Ask about a shoot</a>
+</div>
+<div class="ph-grid">
+<figure class="ph-item" style="margin: 0"><img src="images/photography/photo-1.jpg" alt="Christmas product shoot for FLO Skincare, behind the scenes" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/photography/photo-2.jpg" alt="FLO Skincare Tallow Salt Scrub held in front of a Christmas tree" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/photography/photo-3.jpg" alt="FLO Skincare range styled outdoors with rosemary" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/photography/photo-4.jpg" alt="FLO Skincare Detox Kit photographed in the sunshine" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/photography/photo-5.jpg" alt="FLO Skincare products opened by the pool" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></figure>
 </div>
 </div>
 </section>
@@ -253,6 +281,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     var o=document.querySelector('#cf-service option'); if(o) o.textContent='Website design (£250)';
   }
 })();
+</script>
+<script>
+(function(){var els=document.querySelectorAll('.ph-item');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var i=[].indexOf.call(els,x.target);setTimeout(function(){x.target.classList.add('in')},i*120);io.unobserve(x.target)}})},{threshold:.15});
+els.forEach(function(e){io.observe(e)});})();
 </script>
 </body>
 </html>
