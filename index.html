@@ -31,6 +31,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .ph-item img{transition:transform .7s ease}
 .ph-item:hover img{transform:scale(1.06)}
 @media (prefers-reduced-motion: reduce){.ph-item{opacity:1;transform:none;transition:none}.ph-item img{transition:none}}
+.ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ct-reels{max-width:900px}
+@media (max-width:700px){.ct-grid{grid-template-columns:repeat(2,1fr)}.ct-reels{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -44,6 +47,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; font-size: 15px; font-weight: 500">
 <a href="#about" style="color: #FFFFFF; text-decoration: none">About</a>
 <a href="#services" style="color: #FFFFFF; text-decoration: none">Services</a>
+<a href="#content-examples" style="color: #FFFFFF; text-decoration: none">Our work</a>
 <a href="#photography" style="color: #FFFFFF; text-decoration: none">Photography</a>
 <a href="#websites" style="color: #FFFFFF; text-decoration: none">Websites</a>
 <a href="#reviews" style="color: #FFFFFF; text-decoration: none">Reviews</a>
@@ -109,7 +113,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05">CONTENT PACKAGES</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D6D6D6">Monthly content made for your business. Choose 12, 16 or 20 posts a month.</p>
 <ul style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.9; color: #D6D6D6">
-<li>12, 16 or 20 posts per month</li>
+<li>12, 16 or 20 posts per month (<a href="#content-examples" style="color: #FF5A5F">see examples</a>)</li>
 <li>Product photography (<a href="#photography" style="color: #FF5A5F">see examples</a>)</li>
 </ul>
 <div style="display: flex; flex-direction: column; gap: 10px">
@@ -148,6 +152,34 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 1px; color: #FFFFFF">CALL LENGTH: APPROX. 60 TO 90 MINS</p>
 <p style="margin: auto 0 0 0; font-size: 15px; color: #BDBDBD">Fixed price <span style="font-family: Anton, Impact, sans-serif; font-size: 44px; color: #FFFFFF">£75</span></p>
 </article>
+</div>
+</div>
+</section>
+
+<section id="content-examples" style="background: #0E0E0E; color: #FFFFFF; border-top: 1px solid #2A2A2A">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 3px; color: #FF5A5F">OUR WORK</p>
+<h2 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(40px, 5vw, 72px); line-height: 1">CONTENT EXAMPLES</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D6D6D6">Posts and Reels we've created for real clients, from permanent makeup artists to personal trainers and skincare brands.</p>
+</div>
+<a href="https://wa.me/447706666308?text=Hi%20Natasha!%20I%27d%20love%20to%20know%20more%20about%20your%20content%20packages." style="background: #B3121D; color: #FFFFFF; text-decoration: none; padding: 16px 26px; font-weight: 700; display: inline-block">Ask about content</a>
+</div>
+<h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 28px; letter-spacing: 1px">POSTS</h3>
+<div class="ct-grid">
+<figure class="ph-item" style="margin: 0"><img src="images/content/post-1.jpg" alt="Lip blush post for Celestial PMU" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/content/post-2.jpg" alt="Brow healing advice post for Celestial PMU" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/content/post-3.jpg" alt="Quote post for Paiigefitness" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/content/post-4.jpg" alt="Treatment room post for The Treatment Room by Hayley Casey" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/content/post-5.jpg" alt="Permanent makeup education post for Hayley Casey PMU" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></figure>
+<figure class="ph-item" style="margin: 0"><img src="images/content/post-6.jpg" alt="Summer product collage for FLO Skincare" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></figure>
+</div>
+<h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 28px; letter-spacing: 1px">REELS</h3>
+<div class="ct-grid ct-reels">
+<figure class="ph-item" style="margin: 0; background: #000000"><video class="reel" src="videos/reel-1.mp4" poster="images/content/reel-1.jpg" muted loop playsinline controls preload="none" aria-label="Permanent makeup Reel" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover"></video></figure>
+<figure class="ph-item" style="margin: 0; background: #000000"><video class="reel" src="videos/reel-2.mp4" poster="images/content/reel-2.jpg" muted loop playsinline controls preload="none" aria-label="Personal trainer Reel" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover"></video></figure>
+<figure class="ph-item" style="margin: 0; background: #000000"><video class="reel" src="videos/reel-3.mp4" poster="images/content/reel-3.jpg" muted loop playsinline controls preload="none" aria-label="Gym coaching Reel" style="display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover"></video></figure>
 </div>
 </div>
 </section>
@@ -287,6 +319,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var i=[].indexOf.call(els,x.target);setTimeout(function(){x.target.classList.add('in')},i*120);io.unobserve(x.target)}})},{threshold:.15});
 els.forEach(function(e){io.observe(e)});})();
+</script>
+<script>
+(function(){var v=document.querySelectorAll('video.reel');if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(en){en.forEach(function(x){var el=x.target;if(x.isIntersecting){if(el.preload==='none')el.preload='auto';var p=el.play();if(p&&p.catch)p.catch(function(){})}else{el.pause()}})},{threshold:.5});
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)v.forEach(function(e){io.observe(e)});})();
 </script>
 </body>
 </html>
