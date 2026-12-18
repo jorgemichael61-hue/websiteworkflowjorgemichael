@@ -124,7 +124,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <li>Calendar organisation</li>
 <li>And much more</li>
 </ul>
-<p style="margin: auto 0 0 0; font-size: 15px; color: #BDBDBD">Starting from <span style="font-family: Anton, Impact, sans-serif; font-size: 44px; color: #FFFFFF">£250</span></p>
+<p style="margin: auto 0 0 0; font-size: 15px; line-height: 1.5; color: #BDBDBD"><span style="display: block; font-family: Anton, Impact, sans-serif; font-size: 30px; line-height: 1.1; color: #FFFFFF">PRICE CONFIRMED</span>during your free consultation, based on what you need.</p>
 </article>
 <article style="flex: 1 1 300px; min-width: 0; background: #1A1A1A; border-top: 6px solid #B3121D; padding: 36px; display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 32px; line-height: 1.05">LEAD GEN TRAINING CALL</h3>
@@ -159,10 +159,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #555555">Ready in 7 to 10 working days once we receive your content and materials.</p>
 </div>
 <div style="flex: 1 1 380px; min-width: 0; background: #B3121D; color: #FFFFFF; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: center; gap: 20px">
-<p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1">LAUNCH OFFER</p>
-<p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(88px, 12vw, 160px); line-height: 0.9">£150</p>
+<p class="offer-on" style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1">LAUNCH OFFER</p>
+<p class="offer-on" style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(88px, 12vw, 160px); line-height: 0.9">£150</p>
+<p class="offer-on" style="margin: 0; font-size: 18px; line-height: 1.5; font-weight: 600">Offer ends <strong>31st December</strong>. From 1st January the price goes up to <strong style="font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 26px">£250</strong>.</p>
+<p class="offer-off" style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(88px, 12vw, 160px); line-height: 0.9; display: none">£250</p>
 <div style="border-top: 3px solid #FFFFFF; padding-top: 20px">
-<p style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(40px, 5.5vw, 72px); line-height: 0.95">ONLY 5 SPACES AVAILABLE</p>
+<p class="offer-on" style="margin: 0; font-family: Anton, Impact, sans-serif; font-size: clamp(40px, 5.5vw, 72px); line-height: 0.95">ONLY 5 SPACES AVAILABLE</p>
 </div>
 <a href="https://wa.me/447706666308?text=Hi%20Natasha!%20I%27d%20like%20to%20secure%20a%20spot%20for%20the%20%C2%A3150%20website%20design%20launch%20offer." style="align-self: flex-start; background: #25D366; color: #0E0E0E; text-decoration: none; padding: 18px 30px; font-weight: 700; font-size: 17px; display: inline-block">Secure your spot on WhatsApp</a>
 </div>
@@ -242,5 +244,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <a class="wa-float" href="https://wa.me/447706666308?text=Hi%20Natasha%21%20I%27d%20like%20to%20know%20more%20about%20the%20services%20you%20offer%20%E2%98%BA%EF%B8%8F" aria-label="Message us on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span>WhatsApp</span></a>
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+(function(){
+  if (new Date() >= new Date('2027-01-01T00:00:00')) {
+    document.querySelectorAll('.offer-on').forEach(function(e){e.style.display='none'});
+    document.querySelectorAll('.offer-off').forEach(function(e){e.style.display='block'});
+    var t=document.querySelector('#websites p'); if(t) t.textContent='WEBSITE DESIGN';
+    var o=document.querySelector('#cf-service option'); if(o) o.textContent='Website design (£250)';
+  }
+})();
+</script>
 </body>
 </html>
